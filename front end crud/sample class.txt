@@ -1,0 +1,21 @@
+df{'gender'].unique()
+g={'male':0,'female':1}
+df['gender']=df['gender'].map(p)
+df['ever_married'].unique()
+df['ever_married']=df['ever_married'].map({'yes':1,'no':0})
+df['work_type'].unique()
+only 257 clients
+df{['gender','age','hypertension','ever_married','residence_type',avg_glucose_level','bmi'}]
+x=dfiloc[:,10:11]
+y=dfoloc{:,10:11]
+from sklearn.model_selection import train_test_test_split
+x_train,x_test,y_train,y_test=train_test_splt(x,y,test_size=0.2)
+from skleran.tree import DecisionTreeClassifier
+alg= DecisionTreClassifier()
+model=alg.fit(x_train,y_train)
+pred=model.predict(x_test)
+from sklearn.metrics import accuracy_score
+accuracy_score(pred,y_test)*100
+prediction=model.predict([[28,0,1,0,1,0,1,181,23,44,4,2]])
+if prediction[0]==0;
+print("no stroke detected")
